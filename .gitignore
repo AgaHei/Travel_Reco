@@ -1,0 +1,22 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Environment
+.env
+
+# Personal notes
+notes/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook metadata
+.ipynb_checkpoints/
+
+# AWS credentials (if any)
+*.pem

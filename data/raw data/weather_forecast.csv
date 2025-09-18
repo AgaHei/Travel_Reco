@@ -1,0 +1,106 @@
+City,Date,Avg Temperature (°C),Total Rainfall (mm),Max Wind Speed (kph),Weather
+Mont Saint Michel,2025-09-09,15.5,0.0,18.4,Partly Cloudy 
+Mont Saint Michel,2025-09-10,14.5,3.95,24.5,Patchy rain nearby
+Mont Saint Michel,2025-09-11,13.8,3.92,25.9,Patchy rain nearby
+St Malo,2025-09-09,16.2,0.75,31.0,Patchy rain nearby
+St Malo,2025-09-10,16.2,1.73,35.3,Patchy rain nearby
+St Malo,2025-09-11,15.8,2.0,37.4,Patchy rain nearby
+Bayeux,2025-09-09,16.4,0.0,13.0,Sunny
+Bayeux,2025-09-10,15.3,1.4,28.4,Patchy rain nearby
+Bayeux,2025-09-11,14.8,1.14,33.1,Patchy rain nearby
+Le Havre,2025-09-09,16.8,0.28,17.3,Patchy rain nearby
+Le Havre,2025-09-10,16.3,2.73,38.5,Patchy rain nearby
+Le Havre,2025-09-11,16.2,4.06,36.0,Patchy rain nearby
+Rouen,2025-09-09,16.2,0.0,15.1,Partly Cloudy 
+Rouen,2025-09-10,15.1,2.08,26.3,Patchy rain nearby
+Rouen,2025-09-11,14.7,2.49,31.7,Patchy rain nearby
+Paris,2025-09-09,19.5,0.0,11.9,Sunny
+Paris,2025-09-10,17.6,0.6,21.2,Patchy rain nearby
+Paris,2025-09-11,17.6,0.5,24.5,Patchy rain nearby
+Amiens,2025-09-09,16.3,0.0,11.2,Partly Cloudy 
+Amiens,2025-09-10,15.9,1.26,29.2,Patchy rain nearby
+Amiens,2025-09-11,15.2,1.27,32.0,Patchy rain nearby
+Lille,2025-09-09,17.3,0.01,13.7,Sunny
+Lille,2025-09-10,17.1,0.85,28.8,Patchy rain nearby
+Lille,2025-09-11,16.2,1.15,28.8,Patchy rain nearby
+Strasbourg,2025-09-09,17.1,16.6,15.5,Moderate rain
+Strasbourg,2025-09-10,16.5,0.1,9.0,Partly Cloudy 
+Strasbourg,2025-09-11,16.6,0.37,20.9,Patchy rain nearby
+Chateau du Haut Koenigsbourg,2025-09-09,16.9,11.37,13.3,Moderate rain
+Chateau du Haut Koenigsbourg,2025-09-10,16.1,0.25,9.7,Patchy rain nearby
+Chateau du Haut Koenigsbourg,2025-09-11,16.2,0.27,19.4,Patchy rain nearby
+Colmar,2025-09-09,16.9,22.73,11.9,Heavy rain
+Colmar,2025-09-10,15.4,0.49,7.6,Patchy rain nearby
+Colmar,2025-09-11,15.2,0.37,21.6,Patchy rain nearby
+Eguisheim,2025-09-09,16.9,22.73,11.9,Heavy rain
+Eguisheim,2025-09-10,15.4,0.49,7.6,Patchy rain nearby
+Eguisheim,2025-09-11,15.2,0.37,21.6,Patchy rain nearby
+Besancon,2025-09-09,16.0,17.44,10.4,Moderate rain
+Besancon,2025-09-10,15.7,0.13,10.4,Patchy rain nearby
+Besancon,2025-09-11,15.2,1.26,21.6,Patchy rain nearby
+Dijon,2025-09-09,16.9,2.24,15.8,Patchy rain nearby
+Dijon,2025-09-10,16.2,1.12,16.2,Patchy rain nearby
+Dijon,2025-09-11,15.3,0.72,20.9,Patchy rain nearby
+Annecy,2025-09-09,14.7,12.96,4.0,Moderate rain
+Annecy,2025-09-10,14.4,1.53,6.1,Patchy rain nearby
+Annecy,2025-09-11,12.6,0.41,6.8,Patchy rain nearby
+Grenoble,2025-09-09,16.6,3.07,7.6,Patchy rain nearby
+Grenoble,2025-09-10,13.2,1.57,7.6,Patchy rain nearby
+Grenoble,2025-09-11,12.6,0.22,6.5,Patchy rain nearby
+Lyon,2025-09-09,18.3,0.69,10.1,Patchy rain nearby
+Lyon,2025-09-10,18.8,0.0,6.8,Sunny
+Lyon,2025-09-11,18.4,0.05,12.6,Partly Cloudy 
+Gorges du Verdon,2025-09-09,17.1,5.13,6.5,Moderate rain
+Gorges du Verdon,2025-09-10,15.9,4.66,6.8,Patchy rain nearby
+Gorges du Verdon,2025-09-11,15.6,0.0,12.2,Sunny
+Bormes les Mimosas,2025-09-09,23.5,0.12,26.3,Patchy rain nearby
+Bormes les Mimosas,2025-09-10,22.8,0.0,33.5,Sunny
+Bormes les Mimosas,2025-09-11,22.6,0.0,40.7,Sunny
+Cassis,2025-09-09,23.2,0.0,27.4,Sunny
+Cassis,2025-09-10,22.5,0.0,34.6,Sunny
+Cassis,2025-09-11,21.8,0.0,37.1,Sunny
+Marseille,2025-09-09,23.8,0.01,24.8,Sunny
+Marseille,2025-09-10,23.0,0.0,34.6,Sunny
+Marseille,2025-09-11,22.3,0.0,36.0,Sunny
+Aix en Provence,2025-09-09,23.6,0.01,17.6,Partly Cloudy 
+Aix en Provence,2025-09-10,22.7,0.0,21.2,Sunny
+Aix en Provence,2025-09-11,21.6,0.0,26.3,Sunny
+Avignon,2025-09-09,22.6,1.75,29.9,Patchy rain nearby
+Avignon,2025-09-10,22.4,0.0,22.0,Sunny
+Avignon,2025-09-11,21.6,0.0,20.9,Sunny
+Uzes,2025-09-09,22.9,5.25,18.4,Moderate rain
+Uzes,2025-09-10,23.0,0.05,25.2,Sunny
+Uzes,2025-09-11,21.8,0.0,25.2,Sunny
+Nimes,2025-09-09,22.9,5.25,18.4,Moderate rain
+Nimes,2025-09-10,23.0,0.05,25.2,Sunny
+Nimes,2025-09-11,21.8,0.0,25.2,Sunny
+Aigues Mortes,2025-09-09,22.2,3.0,18.0,Patchy rain nearby
+Aigues Mortes,2025-09-10,22.7,0.19,34.6,Patchy rain nearby
+Aigues Mortes,2025-09-11,22.0,0.0,33.1,Sunny
+Saintes Maries de la mer,2025-09-09,22.8,5.44,28.4,Moderate rain
+Saintes Maries de la mer,2025-09-10,23.1,0.0,28.4,Sunny
+Saintes Maries de la mer,2025-09-11,22.3,0.0,28.4,Sunny
+Collioure,2025-09-09,20.3,1.78,20.5,Patchy rain nearby
+Collioure,2025-09-10,21.1,0.35,17.3,Patchy rain nearby
+Collioure,2025-09-11,20.0,0.02,24.8,Partly Cloudy 
+Carcassonne,2025-09-09,16.6,5.86,20.9,Moderate rain
+Carcassonne,2025-09-10,17.3,0.23,21.2,Patchy rain nearby
+Carcassonne,2025-09-11,18.6,0.07,29.2,Partly Cloudy 
+Ariege,2025-09-09,13.6,5.74,9.4,Moderate rain
+Ariege,2025-09-10,15.6,0.7,12.2,Patchy rain nearby
+Ariege,2025-09-11,16.3,0.91,15.5,Patchy rain nearby
+Toulouse,2025-09-09,16.4,1.79,17.3,Patchy rain nearby
+Toulouse,2025-09-10,17.9,0.52,19.8,Patchy rain nearby
+Toulouse,2025-09-11,19.2,0.15,24.1,Patchy rain nearby
+Montauban,2025-09-09,15.7,1.69,16.2,Patchy rain nearby
+Montauban,2025-09-10,16.8,0.58,21.2,Patchy rain nearby
+Montauban,2025-09-11,18.5,1.0,23.0,Patchy rain nearby
+Biarritz,2025-09-09,16.6,0.76,11.5,Patchy rain nearby
+Biarritz,2025-09-10,17.7,1.64,22.7,Patchy rain nearby
+Biarritz,2025-09-11,19.3,1.85,23.8,Patchy rain nearby
+Bayonne,2025-09-09,16.5,0.76,11.2,Patchy rain nearby
+Bayonne,2025-09-10,17.6,1.66,21.2,Patchy rain nearby
+Bayonne,2025-09-11,19.2,1.84,22.7,Patchy rain nearby
+La Rochelle,2025-09-09,16.7,0.0,18.7,Sunny
+La Rochelle,2025-09-10,18.1,7.21,42.8,Moderate rain
+La Rochelle,2025-09-11,18.2,3.48,35.6,Patchy rain nearby
