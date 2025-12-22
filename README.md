@@ -1,10 +1,11 @@
 # 🧭 Plan Your Trip with Kayak
 
-This project was built as part of the Jedha Data Science Bootcamp. It helps users discover the best travel destinations in France based on real-time weather and hotel data.
+This project was built as part of the Jedha Data Science and Engineering Fullstack Bootcamp. It helps users discover the best travel destinations in France based on real-time weather and hotel data.
 
 ## 🚀 Project Overview
 
 Kayak's marketing team wants to recommend destinations based on:
+
 - Weather forecasts
 - Hotel ratings and availability
 
@@ -42,6 +43,7 @@ Sensitive credentials (API keys, AWS access) are stored in a `.env` file and exc
 
 ## 📊 Visuals
 
+![Top 35 Cities to Visit in France](maps/top_cities_to_visit_in_france.png)
 ![Best Rated Hotels in France](maps/best_rated_hotels_in_france.png)
 ![Top 5 Destinations Map](maps/top_destinations_map.png)
 ![Top 20 Hotels Map](maps/top_hotels_map.png)
