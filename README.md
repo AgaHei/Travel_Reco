@@ -44,7 +44,7 @@ Sensitive credentials (API keys, AWS access) are stored in a `.env` file and exc
 ## 📊 Visualizations
 
 ### 1. Overview of All French Cities
-![Top 35 Cities to Visit in France](maps/top_cities_to_visit_in_france.png)
+![Top 35 Cities to Visit in France](maps/cities_overview.png)
 
 ### 2. Climate-Based Destination Analysis
 ![Sunniest Destinations in France](maps/sunniest_destinations_france.png)
