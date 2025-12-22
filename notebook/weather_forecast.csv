@@ -1,0 +1,106 @@
+City,Date,Avg Temperature (°C),Total Rainfall (mm),Max Wind Speed (kph),Weather
+Mont Saint Michel,2025-12-22,7.1,0.4,19.4,Patchy rain nearby
+Mont Saint Michel,2025-12-23,6.4,0.0,15.8,Partly Cloudy 
+Mont Saint Michel,2025-12-24,2.4,0.0,24.1,Partly Cloudy 
+St Malo,2025-12-22,8.4,0.02,32.0,Cloudy 
+St Malo,2025-12-23,8.4,0.04,31.3,Partly Cloudy 
+St Malo,2025-12-24,5.8,0.02,37.4,Partly Cloudy 
+Bayeux,2025-12-22,8.8,0.89,23.8,Patchy rain nearby
+Bayeux,2025-12-23,7.1,0.0,20.2,Partly Cloudy 
+Bayeux,2025-12-24,3.1,0.0,29.5,Sunny
+Le Havre,2025-12-22,10.0,1.01,29.9,Patchy rain nearby
+Le Havre,2025-12-23,7.2,0.0,24.1,Partly Cloudy 
+Le Havre,2025-12-24,3.6,0.0,33.5,Sunny
+Rouen,2025-12-22,9.2,0.47,27.7,Patchy rain nearby
+Rouen,2025-12-23,4.8,0.0,17.6,Partly Cloudy 
+Rouen,2025-12-24,1.6,0.0,27.4,Partly Cloudy 
+Paris,2025-12-22,10.2,0.31,22.7,Patchy rain nearby
+Paris,2025-12-23,6.4,0.0,15.5,Partly Cloudy 
+Paris,2025-12-24,4.0,0.0,23.8,Partly Cloudy 
+Amiens,2025-12-22,8.2,0.02,19.4,Partly Cloudy 
+Amiens,2025-12-23,3.8,0.0,21.2,Sunny
+Amiens,2025-12-24,1.3,0.0,30.2,Partly Cloudy 
+Lille,2025-12-22,7.3,0.01,13.7,Partly Cloudy 
+Lille,2025-12-23,3.9,0.0,19.4,Sunny
+Lille,2025-12-24,1.0,0.0,25.2,Sunny
+Strasbourg,2025-12-22,3.9,0.0,8.6,Partly Cloudy 
+Strasbourg,2025-12-23,3.2,0.0,15.1,Partly Cloudy 
+Strasbourg,2025-12-24,2.2,0.15,28.4,Patchy rain nearby
+Chateau du Haut Koenigsbourg,2025-12-22,3.3,0.0,6.8,Partly Cloudy 
+Chateau du Haut Koenigsbourg,2025-12-23,2.1,0.0,13.3,Partly Cloudy 
+Chateau du Haut Koenigsbourg,2025-12-24,1.3,0.86,25.2,Patchy rain nearby
+Colmar,2025-12-22,4.0,0.0,6.8,Partly Cloudy 
+Colmar,2025-12-23,1.7,0.0,8.6,Cloudy 
+Colmar,2025-12-24,2.1,0.31,23.8,Patchy rain nearby
+Eguisheim,2025-12-22,4.0,0.0,6.8,Partly Cloudy 
+Eguisheim,2025-12-23,1.7,0.0,8.6,Cloudy 
+Eguisheim,2025-12-24,2.1,0.31,23.8,Patchy rain nearby
+Besancon,2025-12-22,6.3,0.0,8.3,Partly Cloudy 
+Besancon,2025-12-23,3.7,0.0,14.8,Sunny
+Besancon,2025-12-24,2.1,0.02,22.3,Overcast 
+Dijon,2025-12-22,7.2,0.0,9.4,Partly Cloudy 
+Dijon,2025-12-23,4.4,0.0,13.7,Partly Cloudy 
+Dijon,2025-12-24,1.3,0.0,30.2,Cloudy 
+Annecy,2025-12-22,5.5,0.0,6.1,Partly Cloudy 
+Annecy,2025-12-23,4.1,0.0,5.8,Partly Cloudy 
+Annecy,2025-12-24,1.8,1.13,13.0,Patchy rain nearby
+Grenoble,2025-12-22,3.5,2.39,7.6,Patchy rain nearby
+Grenoble,2025-12-23,2.1,0.01,5.4,Partly Cloudy 
+Grenoble,2025-12-24,2.7,0.94,8.3,Patchy rain nearby
+Lyon,2025-12-22,9.4,8.04,7.2,Moderate rain
+Lyon,2025-12-23,7.4,0.0,8.3,Overcast 
+Lyon,2025-12-24,4.1,0.08,22.0,Overcast 
+Gorges du Verdon,2025-12-22,6.0,14.09,11.5,Moderate rain
+Gorges du Verdon,2025-12-23,5.3,1.43,10.8,Patchy rain nearby
+Gorges du Verdon,2025-12-24,4.9,0.11,5.8,Patchy rain nearby
+Bormes les Mimosas,2025-12-22,12.3,27.35,55.4,Heavy rain
+Bormes les Mimosas,2025-12-23,12.6,36.15,53.6,Heavy rain
+Bormes les Mimosas,2025-12-24,11.9,11.67,13.3,Moderate rain
+Cassis,2025-12-22,11.7,22.51,54.4,Heavy rain
+Cassis,2025-12-23,11.9,26.3,44.6,Heavy rain
+Cassis,2025-12-24,11.0,1.34,11.9,Patchy rain nearby
+Marseille,2025-12-22,12.4,13.23,53.3,Moderate rain
+Marseille,2025-12-23,12.3,16.89,38.5,Moderate rain
+Marseille,2025-12-24,10.8,0.09,12.2,Partly Cloudy 
+Aix en Provence,2025-12-22,10.7,9.13,37.8,Moderate rain
+Aix en Provence,2025-12-23,10.5,10.97,23.4,Moderate rain
+Aix en Provence,2025-12-24,8.7,0.0,6.5,Partly Cloudy 
+Avignon,2025-12-22,12.3,9.65,38.5,Moderate rain
+Avignon,2025-12-23,9.7,20.72,18.4,Heavy rain
+Avignon,2025-12-24,7.0,0.0,34.2,Partly Cloudy 
+Uzes,2025-12-22,11.4,31.54,36.0,Heavy rain
+Uzes,2025-12-23,9.9,17.17,20.5,Moderate rain
+Uzes,2025-12-24,7.5,0.0,29.2,Partly Cloudy 
+Nimes,2025-12-22,11.4,31.54,36.0,Heavy rain
+Nimes,2025-12-23,9.9,17.17,20.5,Moderate rain
+Nimes,2025-12-24,7.5,0.0,29.2,Partly Cloudy 
+Aigues Mortes,2025-12-22,12.4,70.14,55.8,Heavy rain
+Aigues Mortes,2025-12-23,11.2,28.93,30.2,Heavy rain
+Aigues Mortes,2025-12-24,9.4,0.04,30.6,Cloudy 
+Saintes Maries de la mer,2025-12-22,12.4,17.94,44.3,Moderate rain
+Saintes Maries de la mer,2025-12-23,10.4,14.34,22.0,Moderate rain
+Saintes Maries de la mer,2025-12-24,7.7,0.0,37.4,Partly Cloudy 
+Collioure,2025-12-22,7.0,38.05,34.2,Heavy rain
+Collioure,2025-12-23,6.7,26.09,36.4,Heavy rain
+Collioure,2025-12-24,8.3,0.52,28.4,Patchy rain nearby
+Carcassonne,2025-12-22,3.7,40.8,17.3,Heavy rain
+Carcassonne,2025-12-23,2.7,47.55,17.6,Heavy rain
+Carcassonne,2025-12-24,5.1,0.26,22.0,Patchy rain nearby
+Ariege,2025-12-22,0.8,19.02,6.1,Heavy snow
+Ariege,2025-12-23,1.1,26.1,6.8,Heavy rain
+Ariege,2025-12-24,2.8,0.64,9.0,Patchy rain nearby
+Toulouse,2025-12-22,5.1,13.34,14.0,Moderate rain
+Toulouse,2025-12-23,5.4,12.28,13.7,Moderate rain
+Toulouse,2025-12-24,6.7,0.37,18.4,Patchy rain nearby
+Montauban,2025-12-22,5.6,11.98,11.2,Moderate rain
+Montauban,2025-12-23,6.0,4.6,13.7,Patchy rain nearby
+Montauban,2025-12-24,6.8,0.16,15.5,Patchy rain nearby
+Biarritz,2025-12-22,6.8,0.83,13.3,Patchy rain nearby
+Biarritz,2025-12-23,7.6,14.6,13.7,Moderate rain
+Biarritz,2025-12-24,7.9,1.14,14.4,Patchy rain nearby
+Bayonne,2025-12-22,6.8,0.83,13.3,Patchy rain nearby
+Bayonne,2025-12-23,7.6,14.6,13.7,Moderate rain
+Bayonne,2025-12-24,7.9,1.14,14.4,Patchy rain nearby
+La Rochelle,2025-12-22,8.8,1.42,29.2,Patchy rain nearby
+La Rochelle,2025-12-23,7.9,0.28,22.0,Patchy rain nearby
+La Rochelle,2025-12-24,5.4,0.05,38.2,Partly Cloudy 
